@@ -2,6 +2,12 @@
 
 <div align="center">
 
+<img src="assets/profile-banner.jpg" alt="Dr. AbdulQawi Almohamadi — Healthcare Executive and Digital Health" width="100%" />
+
+</div>
+
+<div align="center">
+
 **Physician | Clinical Director | Healthcare Quality & Patient Safety | Health Insurance | Digital Health**
 
 [![Website](https://img.shields.io/badge/Website-abdulqawiqaid.org-1e40af?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.abdulqawiqaid.org)
