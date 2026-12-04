@@ -5,7 +5,8 @@
 **Physician | Clinical Director | Healthcare Quality & Patient Safety | Health Insurance | Digital Health**
 
 [![Website](https://img.shields.io/badge/Website-abdulqawiqaid.org-1e40af?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.abdulqawiqaid.org)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@abdulqawiqaid.org)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulqawiqaid)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--9472--6667-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-9472-6667)
 
 </div>
 
@@ -93,6 +94,52 @@ My professional experience also includes hospital medical administration and med
 - AI applications in healthcare
 - HTML, SEO, and digital publishing
 
+## Academic & Professional Profiles
+
+- **ORCID:** [0000-0002-9472-6667](https://orcid.org/0000-0002-9472-6667)
+- **LinkedIn:** [linkedin.com/in/abdulqawiqaid](https://www.linkedin.com/in/abdulqawiqaid)
+- **EAS Society:** [Member profile](https://www.eas-society.org/member/abdulqawiqaid)
+- **About.me:** [about.me/abdulqawiqaid](https://about.me/abdulqawiqaid)
+- **Curriculum Vitae:** [Blogger CV](https://abdulqawiqaid.blogspot.com/p/cv.html) · [CV profile](https://magic.ly/abdulqawiqaid) · [Previous CV](https://abdulgawigaid.wordpress.com/2022/05/27/cv/)
+
+## Websites & Publishing
+
+- **Official website:** [abdulqawiqaid.org](https://www.abdulqawiqaid.org)
+- **Blogger:** [abdulqawiqaid.blogspot.com](https://abdulqawiqaid.blogspot.com)
+- **Odoo:** [abdulqawiqaid.odoo.com](https://abdulqawiqaid.odoo.com)
+- **WordPress:** [abdulqawiqaid.wordpress.com](https://abdulqawiqaid.wordpress.com)
+- **Medium:** [abdulqawiqaid.medium.com](https://abdulqawiqaid.medium.com)
+- **Tumblr:** [abdulqawiqaid.tumblr.com](https://abdulqawiqaid.tumblr.com)
+
+## Social Media
+
+- **YouTube:** [Abdulqawi Qaid](https://www.youtube.com/user/abdulqawiqaid)
+- **Facebook profile:** [abdulqawiqid](https://www.facebook.com/abdulqawiqid)
+- **Facebook page:** [abdulqawigaid](https://www.facebook.com/abdulqawigaid)
+- **X (Twitter):** [@abdulqawiqaid](https://twitter.com/abdulqawiqaid)
+- **Instagram:** [@abdulqawiqaid](https://instagram.com/abdulqawiqaid)
+- **TikTok:** [@abdulqawiqaid](https://www.tiktok.com/@abdulqawiqaid)
+- **Threads:** [@abdulqawiqaid](https://www.threads.net/@abdulqawiqaid)
+- **Telegram:** [@abdulqawiqaid](https://t.me/abdulqawiqaid)
+- **Snapchat:** [@abdulqawiqaid](https://www.snapchat.com/add/abdulqawiqaid)
+- **Pinterest:** [abdulqawiqaid](https://www.pinterest.com/abdulqawiqaid)
+- **Flickr:** [abdulqawigaid](https://www.flickr.com/people/abdulqawigaid)
+- **SoundCloud:** [abdulqawiqaid](https://soundcloud.com/abdulqawiqaid)
+- **Vimeo:** [abdulqawiqaid](https://vimeo.com/abdulqawiqaid)
+- **Twitch:** [abdulqawiqaid](https://www.twitch.tv/abdulqawiqaid)
+- **Clubhouse:** [@abdulqawiqaid](https://www.clubhouse.com/@abdulqawiqaid)
+- **Foursquare:** [abdulqawiqaid](https://foursquare.com/abdulqawiqaid)
+- **OK.ru:** [Profile](https://ok.ru/profile/587246488893)
+- **Gravatar:** [abdulqawiqaid](https://ar.gravatar.com/abdulqawiqaid)
+
+## Contact & Other Links
+
+- **Email:** [contact@abdulqawiqaid.org](mailto:contact@abdulqawiqaid.org)
+- **WhatsApp:** [Direct contact](https://wa.me/message/I7I4KHP5QJQMN1)
+- **Skype:** [Connect on Skype](https://join.skype.com/invite/IbjcPrWEQKrV)
+- **GitHub:** [github.com/abdulqawiqaid](https://github.com/abdulqawiqaid)
+- **PayPal:** [paypal.me/abdulqawiqad](https://www.paypal.me/abdulqawiqad)
+
 ## GitHub Statistics
 
 <div align="center">
@@ -105,15 +152,6 @@ My professional experience also includes hospital medical administration and med
 ## Professional Mission
 
 To advance healthcare quality, patient safety, evidence-based leadership, and the responsible adoption of digital technologies and artificial intelligence—helping healthcare organizations deliver safer, more effective, and more sustainable care.
-
-## Connect
-
-- **Website:** [www.abdulqawiqaid.org](https://www.abdulqawiqaid.org)
-- **Email:** [contact@abdulqawiqaid.org](mailto:contact@abdulqawiqaid.org)
-- **LinkedIn:** Add verified profile URL
-- **ORCID:** Add verified profile URL
-- **Google Scholar:** Add verified profile URL
-- **ResearchGate:** Add verified profile URL
 
 ---
 
