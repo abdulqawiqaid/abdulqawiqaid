@@ -134,11 +134,8 @@ My professional experience also includes hospital medical administration and med
 
 ## Contact & Other Links
 
-- **Email:** [contact@abdulqawiqaid.org](mailto:contact@abdulqawiqaid.org)
-- **WhatsApp:** [Direct contact](https://api.whatsapp.com/send?phone=967771144409
-
-
-)
+- **Email:** [contact@abdulqawiqaid.org](mailto:abdulqawiqaid@gmail.com)
+- **WhatsApp:** [Direct contact](https://api.whatsapp.com/send?phone=967771144409)
 - **Skype:** [Connect on Skype](https://join.skype.com/invite/IbjcPrWEQKrV)
 - **GitHub:** [github.com/abdulqawiqaid](https://github.com/abdulqawiqaid)
 - **PayPal:** [paypal.me/abdulqawiqad](https://www.paypal.me/abdulqawiqad)
