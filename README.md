@@ -1,4 +1,4 @@
-# Dr. AbdulQawi Almohammadi
+# Dr. AbdulQawi Almohamadi
 
 <div align="center">
 
@@ -134,8 +134,8 @@ My professional experience also includes hospital medical administration and med
 
 ## Contact & Other Links
 
-- **Email:** [contact@abdulqawiqaid.org](mailto:contact@abdulqawiqaid.org)
-- **WhatsApp:** [Direct contact](https://wa.me/message/I7I4KHP5QJQMN1)
+- **Email:** [abdulqawiqaid@gmail.com](mailto:abdulqawiqaid@gmail.com)
+- **WhatsApp:** [+967 771 144 409](https://wa.me/967771144409)
 - **Skype:** [Connect on Skype](https://join.skype.com/invite/IbjcPrWEQKrV)
 - **GitHub:** [github.com/abdulqawiqaid](https://github.com/abdulqawiqaid)
 - **PayPal:** [paypal.me/abdulqawiqad](https://www.paypal.me/abdulqawiqad)
@@ -144,10 +144,12 @@ My professional experience also includes hospital medical administration and med
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=abdulqawiqaid&show_icons=true&theme=default&hide_border=true" alt="GitHub statistics for abdulqawiqaid" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulqawiqaid&layout=compact&theme=default&hide_border=true" alt="Most used languages" />
+[![GitHub profile](https://img.shields.io/badge/GitHub-View%20repositories-181717?style=for-the-badge&logo=github)](https://github.com/abdulqawiqaid)
+[![GitHub contributions](https://img.shields.io/badge/Activity-View%20contributions-238636?style=for-the-badge&logo=github)](https://github.com/abdulqawiqaid?tab=overview&from=2020-01-01&to=2026-12-31)
 
 </div>
+
+> Live statistics cards have been replaced with reliable GitHub navigation badges to avoid broken third-party image embeds.
 
 ## Professional Mission
 
