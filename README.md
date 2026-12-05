@@ -104,15 +104,12 @@ My professional experience also includes hospital medical administration and med
 
 - **ORCID:** [0000-0002-9472-6667](https://orcid.org/0000-0002-9472-6667)
 - **LinkedIn:** [linkedin.com/in/abdulqawiqaid](https://www.linkedin.com/in/abdulqawiqaid)
-- **EAS Society:** [Member profile](https://www.eas-society.org/member/abdulqawiqaid)
 - **About.me:** [about.me/abdulqawiqaid](https://about.me/abdulqawiqaid)
-- **Curriculum Vitae:** [Blogger CV](https://abdulqawiqaid.blogspot.com/p/cv.html) · [CV profile](https://magic.ly/abdulqawiqaid) · [Previous CV](https://abdulgawigaid.wordpress.com/2022/05/27/cv/)
+- **Curriculum Vitae:** [View CV](https://www.abdulqawiqaid.org/p/cv.html)
 
 ## Websites & Publishing
 
-- **Official website:** [abdulqawiqaid.org](https://www.abdulqawiqaid.org)
-- **Blogger:** [abdulqawiqaid.blogspot.com](https://abdulqawiqaid.blogspot.com)
-- **Odoo:** [abdulqawiqaid.odoo.com](https://abdulqawiqaid.odoo.com)
+- **Official website and blog:** [abdulqawiqaid.org](https://www.abdulqawiqaid.org)
 - **WordPress:** [abdulqawiqaid.wordpress.com](https://abdulqawiqaid.wordpress.com)
 - **Medium:** [abdulqawiqaid.medium.com](https://abdulqawiqaid.medium.com)
 - **Tumblr:** [abdulqawiqaid.tumblr.com](https://abdulqawiqaid.tumblr.com)
@@ -125,7 +122,6 @@ My professional experience also includes hospital medical administration and med
 - **X (Twitter):** [@abdulqawiqaid](https://twitter.com/abdulqawiqaid)
 - **Instagram:** [@abdulqawiqaid](https://instagram.com/abdulqawiqaid)
 - **TikTok:** [@abdulqawiqaid](https://www.tiktok.com/@abdulqawiqaid)
-- **Threads:** [@abdulqawiqaid](https://www.threads.net/@abdulqawiqaid)
 - **Telegram:** [@abdulqawiqaid](https://t.me/abdulqawiqaid)
 - **Snapchat:** [@abdulqawiqaid](https://www.snapchat.com/add/abdulqawiqaid)
 - **Pinterest:** [abdulqawiqaid](https://www.pinterest.com/abdulqawiqaid)
@@ -134,7 +130,6 @@ My professional experience also includes hospital medical administration and med
 - **Vimeo:** [abdulqawiqaid](https://vimeo.com/abdulqawiqaid)
 - **Twitch:** [abdulqawiqaid](https://www.twitch.tv/abdulqawiqaid)
 - **Clubhouse:** [@abdulqawiqaid](https://www.clubhouse.com/@abdulqawiqaid)
-- **Foursquare:** [abdulqawiqaid](https://foursquare.com/abdulqawiqaid)
 - **OK.ru:** [Profile](https://ok.ru/profile/587246488893)
 - **Gravatar:** [abdulqawiqaid](https://ar.gravatar.com/abdulqawiqaid)
 
@@ -142,7 +137,6 @@ My professional experience also includes hospital medical administration and med
 
 - **Email:** [abdulqawiqaid@gmail.com](mailto:abdulqawiqaid@gmail.com)
 - **WhatsApp:** [+967 771 144 409](https://wa.me/967771144409)
-- **Skype:** [Connect on Skype](https://join.skype.com/invite/IbjcPrWEQKrV)
 - **GitHub:** [github.com/abdulqawiqaid](https://github.com/abdulqawiqaid)
 - **PayPal:** [paypal.me/abdulqawiqad](https://www.paypal.me/abdulqawiqad)
 
