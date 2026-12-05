@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.jpg" alt="Dr. AbdulQawi Almohamadi — Healthcare Executive and Digital Health" width="100%" />
+<img src="assets/a_professional_high_resolution_infographic_banner.png" alt="Dr. AbdulQawi Almohamadi — Healthcare Executive and Digital Health" width="100%" />
 
 </div>
 
