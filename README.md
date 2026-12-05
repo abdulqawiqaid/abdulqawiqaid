@@ -103,6 +103,7 @@ My professional experience also includes hospital medical administration and med
 ## Academic & Professional Profiles
 
 - **ORCID:** [0000-0002-9472-6667](https://orcid.org/0000-0002-9472-6667)
+- **ResearchGate:** [Abdulqawi Almohamadi](https://www.researchgate.net/profile/Abdulqawi-Almohamadi-2)
 - **LinkedIn:** [linkedin.com/in/abdulqawiqaid](https://www.linkedin.com/in/abdulqawiqaid)
 - **About.me:** [about.me/abdulqawiqaid](https://about.me/abdulqawiqaid)
 - **Curriculum Vitae:** [View CV](https://www.abdulqawiqaid.org/p/cv.html)
