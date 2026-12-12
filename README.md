@@ -87,6 +87,29 @@ My interests include Community Medicine, Public Health, Healthcare Management, C
 
 **Research focus:** *The Role of Electronic Health Information Systems (EHIS) in Supporting Decision-Making in Hospitals in Sana’a City.*
 
+## GitHub Activity
+
+<div align="center">
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdulqawiqaid&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github)](https://github.com/abdulqawiqaid)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdulqawiqaid&layout=compact&hide_border=true&langs_count=8)](https://github.com/abdulqawiqaid)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=abdulqawiqaid&hide_border=true)](https://github.com/abdulqawiqaid)
+
+</div>
+
+*Statistics are generated dynamically by third-party services and may be temporarily unavailable or differ from GitHub's own profile metrics.*
+
+## Featured Work
+
+### Healthcare Leadership & Digital Transformation
+- **Hospital governance and quality improvement** — clinical governance, patient safety, performance indicators, policies, and operational improvement frameworks.
+- **Digital health and EHIS** — practical exploration of electronic health information systems, health data, and decision support.
+- **Executive AI and workflow automation** — secure, permission-aware concepts for integrating AI with professional workflows.
+- **Health insurance and medical review** — medical claims review, utilization analysis, and provider performance.
+
+> Some professional projects are maintained in private repositories and are therefore not linked publicly.
+
 ## Current Professional Priorities
 
 - Strengthening clinical governance and patient safety
