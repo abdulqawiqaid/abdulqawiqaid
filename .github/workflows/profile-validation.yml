@@ -1,0 +1,50 @@
+name: Profile README validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, "hardening/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-profile:
+    name: Validate profile README and local assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Validate README
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          test -s README.md || {
+            echo "::error::README.md is missing or empty"
+            exit 1
+          }
+
+          h1_count="$(grep -Ec '^# ' README.md || true)"
+          if [[ "$h1_count" -ne 1 ]]; then
+            echo "::error::README.md must contain exactly one top-level heading; found $h1_count"
+            exit 1
+          fi
+
+          while IFS= read -r asset; do
+            [[ -z "$asset" ]] && continue
+            if [[ ! -f "$asset" ]]; then
+              echo "::error file=$asset::Referenced local asset does not exist"
+              exit 1
+            fi
+          done < <(grep -oE 'src="assets/[^"]+"' README.md | sed -E 's/^src="([^"]+)"$/\1/' | sort -u)
+
+          echo "README and referenced local assets are valid."
